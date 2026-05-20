@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: "Poppins", sans-serif;
+    }
+
+    body{
+        background:#f5f7fa;
+        color:#333;
+    }
+
+    nav{
+        width:100%;
+        background:#111;
+        padding:15px 40px;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        position:fixed;
+        top:0;
+        z-index:10;
+    }
+
+    nav h2{
+        color:white;
+        font-size:24px;
+        letter-spacing:1px;
+    }
+
+    nav ul{
+        display:flex;
+        list-style:none;
+    }
+
+    nav ul li{
+        margin-left:25px;
+    }
+
+    nav ul li a{
+        color:white;
+        text-decoration:none;
+        font-size:16px;
+        transition:0.3s;
+    }
+
+    nav ul li a:hover{
+        color:#00aaff;
+    }
+
+    section{
+        padding:100px 60px;
+    }
+
+    /* Hero */
+    .hero{
+        height:100vh;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+    }
+
+    .hero-text h1{
+        font-size:55px;
+        color:#111;
+    }
+
+    .hero-text p{
+        margin-top:10px;
+        font-size:18px;
+        max-width:450px;
+    }
+
+    .btn{
+        display:inline-block;
+        margin-top:20px;
+        padding:12px 22px;
+        background:#00aaff;
+        color:white;
+        border-radius:5px;
+        text-decoration:none;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#0088cc;
+    }
+
+    /* About */
+    .about, .skills, .projects, .contact{
+        background:white;
+        margin-top:30px;
+        border-radius:10px;
+        padding:40px;
+        box-shadow:0px 2px 10px rgba(0,0,0,0.1);
+    }
+
+    h2{
+        margin-bottom:20px;
+        font-size:32px;
+        color:#111;
+    }
+
+    /* Skills */
+    .skill-box{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(150px, 1fr));
+        gap:20px;
+    }
+
+    .skill{
+        background:#00aaff;
+        color:white;
+        padding:12px;
+        text-align:center;
+        border-radius:8px;
+        font-size:16px;
+    }
+
+    /* Projects */
+    .project-container{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+        gap:25px;
+    }
+
+    .project{
+        background:#f2f2f2;
+        padding:20px;
+        border-radius:10px;
+        transition:0.3s;
+    }
+
+    .project:hover{
+        transform:translateY(-5px);
+    }
+
+    /* Contact */
+    form{
+        display:flex;
+        flex-direction:column;
+    }
+    input, textarea{
+        padding:12px;
+        margin-bottom:15px;
+        border:1px solid #aaa;
+        border-radius:6px;
+        font-size:15px;
+    }
+    button{
+        padding:12px;
+        border:none;
+        background:#00aaff;
+        color:white;
+        font-size:18px;
+        border-radius:6px;
+        cursor:pointer;
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <h2>My Portfolio</h2>
+    <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="PROJECT.HTML">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hi, I'm Aarya 👋</h1>
+        <p>A passionate Frontend Developer fresher eager to build modern and responsive web interfaces.</p>
+        <a class="btn" href="#about">Explore More</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm Aarya, a motivated and enthusiastic fresher who is passionate about learning and growing in the field of web development. 
+        Although I do not have formal work experience yet, I have built my skills through self-learning, online resources, and hands-on practice by creating small projects.
+        I enjoy designing clean, responsive, and user-friendly websites and continuously work on improving my understanding of frontend technologies.
+        I believe in consistency, discipline, and learning new things every day.
+        I am eager to apply my knowledge, work with professionals, and gain real industry experience.
+        My goal is to start my career as a frontend developer, contribute to meaningful projects, and develop strong technical skills that will help me grow into a skilled and confident professional</p>
+</section>
+
+<section class="skills" id="skills">
+    <h2>Skills</h2>
+    <div class="skill-box">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Bootstrap</div>
+        <div class="skill">React (Basics)</div>
+        <div class="skill">Git & GitHub</div>
+    </div>
+</section>
+
+<section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project-container">
+        <div class="project">
+            <h3>🛒 Shopping Website</h3>
+            <p>A responsive shopping UI with product grid and cart design.</p>
+        </div>
+
+        <div class="project">
+            <h3>🔐 Animated Login Page</h3>
+            <p>Modern login form with Lottie animation and smooth UI.</p>
+        </div>
+
+        <div class="project">
+            <h3>📚 Online Book Reading Website</h3>
+            <p>Book preview & payment-based reading access.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button>Send Message</button>
+    </form>
+</section>
+
+</body>
+</html>
